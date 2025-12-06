@@ -1,0 +1,133 @@
+/* General Body Styling */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0c10;
+    font-family: 'Segoe UI', sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Heading Styling */
+h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #66fcf1;
+}
+
+/* Button Styling */
+button, .dash-button {
+    background-color: #1f2833;
+    color: #66fcf1;
+    font-size: 1.5rem;
+    padding: 20px 40px;
+    border: none;
+    border-radius: 15px;
+    margin: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover, .dash-button:hover {
+    background-color: #45a29e;
+    color: #0b0c10;
+    transform: scale(1.05);
+}
+
+/* Center Layout Styling */
+.center-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 85vh;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+/* Quiz Card Container */
+.quiz-card {
+    background-color: #1f2833;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0px 0px 20px #66fcf1;
+    text-align: center;
+}
+
+/* Quiz Question Text */
+.quiz-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Quiz Option Buttons */
+.quiz-option {
+    display: block;
+    background-color: #45a29e;
+    color: white;
+    font-size: 1.2rem;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.quiz-option:hover {
+    background-color: #66fcf1;
+    color: #0b0c10;
+}
+
+/* Final Result Text */
+.result-text {
+    font-size: 1.6rem;
+    color: #66fcf1;
+    margin-top: 20px;
+}
+.explore-page {
+    text-align: center;
+    padding: 30px;
+    background-color: #0b0c1e;
+    color: #fff;
+    min-height: 100vh;
+}
+
+.planet-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.planet-card {
+    background: #1f2041;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 10px #00f7ff;
+    transition: transform 0.3s ease;
+}
+
+.planet-card:hover {
+    transform: scale(1.05);
+}
+
+.planet-title {
+    font-size: 24px;
+    color: #00f7ff;
+}
+
+.planet-description {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.wiki-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ffda6a;
+    text-decoration: none;
+}

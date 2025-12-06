@@ -1,0 +1,18 @@
+{
+  "Mars": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg",
+    "info": "Mars is the fourth planet from the Sun. It is often called the 'Red Planet' due to its reddish appearance."
+  },
+  "Moon": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+    "info": "The Moon is Earth's only natural satellite and the fifth largest moon in the Solar System."
+  },
+  "Sun": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Solar_sys8.jpg",
+    "info": "The Sun is the star at the center of the Solar System. It is a nearly perfect sphere of hot plasma."
+  },
+  "Jupiter": {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg",
+    "info": "Jupiter is the largest planet in our solar system, known for its Great Red Spot and dozens of moons."
+  }
+}

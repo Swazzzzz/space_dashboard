@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Mercury",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg",
+    "description": "Mercury is the smallest planet in the Solar System and the closest to the Sun."
+  },
+  {
+    "name": "Venus",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg",
+    "description": "Venus is the second planet from the Sun and has a thick, toxic atmosphere."
+  },
+  {
+    "name": "Earth",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg",
+    "description": "Earth is the only planet known to support life, with vast oceans and diverse climates."
+  },
+  {
+    "name": "Mars",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg",
+    "description": "Mars is known as the Red Planet and has the largest volcano in the solar system."
+  },
+  {
+    "name": "Jupiter",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg",
+    "description": "Jupiter is the largest planet in our solar system, known for its Great Red Spot."
+  },
+  {
+    "name": "Saturn",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg",
+    "description": "Saturn is famous for its prominent ring system and numerous moons."
+  },
+  {
+    "name": "Uranus",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg",
+    "description": "Uranus rotates on its side and has a pale blue color due to methane in its atmosphere."
+  },
+  {
+    "name": "Neptune",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg",
+    "description": "Neptune is a deep blue planet with supersonic winds and dark storms."
+  },
+  {
+    "name": "Pluto",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Nh-pluto-in-true-color_2x_JPEG-edit-frame.jpg",
+    "description": "Once considered the ninth planet, Pluto is now classified as a dwarf planet."
+  }
+]

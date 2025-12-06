@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Earth", "Mars", "Jupiter", "Venus"],
+    "answer": "Mars"
+  },
+  {
+    "question": "What is the hottest planet in our solar system?",
+    "options": ["Mercury", "Venus", "Mars", "Saturn"],
+    "answer": "Venus"
+  },
+  {
+    "question": "Which planet has the most moons?",
+    "options": ["Jupiter", "Saturn", "Neptune", "Earth"],
+    "answer": "Saturn"
+  },
+  {
+    "question": "What galaxy do we live in?",
+    "options": ["Andromeda", "Milky Way", "Whirlpool", "Black Eye"],
+    "answer": "Milky Way"
+  },
+  {
+    "question": "Which planet has the Great Red Spot?",
+    "options": ["Jupiter", "Mars", "Uranus", "Venus"],
+    "answer": "Jupiter"
+  }
+]
